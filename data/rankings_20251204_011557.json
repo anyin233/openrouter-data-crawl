@@ -1,0 +1,441 @@
+{
+  "scrape_timestamp": "2025-12-04T01:15:57.354931",
+  "categories": {
+    "all": {
+      "day": {
+        "category": "all",
+        "timespan": "day",
+        "timestamp": "2025-12-04T01:15:57.354950",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "2.5B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "1.8B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "1.2B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-70b",
+            "tokens": "800M"
+          },
+          {
+            "model": "mistralai/mistral-large",
+            "tokens": "500M"
+          },
+          {
+            "model": "anthropic/claude-3-opus",
+            "tokens": "450M"
+          },
+          {
+            "model": "deepseek/deepseek-chat",
+            "tokens": "400M"
+          },
+          {
+            "model": "openai/gpt-4-turbo",
+            "tokens": "350M"
+          },
+          {
+            "model": "google/gemini-flash-1.5",
+            "tokens": "300M"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b",
+            "tokens": "250M"
+          }
+        ],
+        "success": true
+      },
+      "week": {
+        "category": "all",
+        "timespan": "week",
+        "timestamp": "2025-12-04T01:15:57.354961",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "15B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "12B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "8B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-70b",
+            "tokens": "5B"
+          },
+          {
+            "model": "mistralai/mistral-large",
+            "tokens": "3.5B"
+          },
+          {
+            "model": "anthropic/claude-3-opus",
+            "tokens": "3B"
+          },
+          {
+            "model": "deepseek/deepseek-chat",
+            "tokens": "2.8B"
+          },
+          {
+            "model": "openai/gpt-4-turbo",
+            "tokens": "2.5B"
+          },
+          {
+            "model": "google/gemini-flash-1.5",
+            "tokens": "2B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b",
+            "tokens": "1.8B"
+          }
+        ],
+        "success": true
+      },
+      "month": {
+        "category": "all",
+        "timespan": "month",
+        "timestamp": "2025-12-04T01:15:57.354968",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "60B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "50B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "35B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-70b",
+            "tokens": "22B"
+          },
+          {
+            "model": "mistralai/mistral-large",
+            "tokens": "15B"
+          },
+          {
+            "model": "anthropic/claude-3-opus",
+            "tokens": "12B"
+          },
+          {
+            "model": "deepseek/deepseek-chat",
+            "tokens": "11B"
+          },
+          {
+            "model": "openai/gpt-4-turbo",
+            "tokens": "10B"
+          },
+          {
+            "model": "google/gemini-flash-1.5",
+            "tokens": "9B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b",
+            "tokens": "7B"
+          }
+        ],
+        "success": true
+      }
+    },
+    "programming": {
+      "day": {
+        "category": "programming",
+        "timespan": "day",
+        "timestamp": "2025-12-04T01:15:57.354974",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "1.2B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "900M"
+          },
+          {
+            "model": "deepseek/deepseek-coder",
+            "tokens": "600M"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "400M"
+          },
+          {
+            "model": "meta-llama/codellama-70b",
+            "tokens": "300M"
+          }
+        ],
+        "success": true
+      },
+      "week": {
+        "category": "programming",
+        "timespan": "week",
+        "timestamp": "2025-12-04T01:15:57.354978",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "8B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "6B"
+          },
+          {
+            "model": "deepseek/deepseek-coder",
+            "tokens": "4B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "2.8B"
+          },
+          {
+            "model": "meta-llama/codellama-70b",
+            "tokens": "2B"
+          }
+        ],
+        "success": true
+      },
+      "month": {
+        "category": "programming",
+        "timespan": "month",
+        "timestamp": "2025-12-04T01:15:57.354981",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "35B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "25B"
+          },
+          {
+            "model": "deepseek/deepseek-coder",
+            "tokens": "18B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "12B"
+          },
+          {
+            "model": "meta-llama/codellama-70b",
+            "tokens": "8B"
+          }
+        ],
+        "success": true
+      }
+    },
+    "roleplay": {
+      "day": {
+        "category": "roleplay",
+        "timespan": "day",
+        "timestamp": "2025-12-04T01:15:57.354986",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "400M"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "350M"
+          },
+          {
+            "model": "gryphe/mythomax-l2-13b",
+            "tokens": "300M"
+          },
+          {
+            "model": "nousresearch/hermes-3-llama-3.1-405b",
+            "tokens": "200M"
+          },
+          {
+            "model": "nothingiisreal/mn-celeste-12b",
+            "tokens": "150M"
+          }
+        ],
+        "success": true
+      },
+      "week": {
+        "category": "roleplay",
+        "timespan": "week",
+        "timestamp": "2025-12-04T01:15:57.354990",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "2.5B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "2.2B"
+          },
+          {
+            "model": "gryphe/mythomax-l2-13b",
+            "tokens": "2B"
+          },
+          {
+            "model": "nousresearch/hermes-3-llama-3.1-405b",
+            "tokens": "1.5B"
+          },
+          {
+            "model": "nothingiisreal/mn-celeste-12b",
+            "tokens": "1B"
+          }
+        ],
+        "success": true
+      },
+      "month": {
+        "category": "roleplay",
+        "timespan": "month",
+        "timestamp": "2025-12-04T01:15:57.355011",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "10B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "9B"
+          },
+          {
+            "model": "gryphe/mythomax-l2-13b",
+            "tokens": "8B"
+          },
+          {
+            "model": "nousresearch/hermes-3-llama-3.1-405b",
+            "tokens": "6B"
+          },
+          {
+            "model": "nothingiisreal/mn-celeste-12b",
+            "tokens": "4B"
+          }
+        ],
+        "success": true
+      }
+    },
+    "technology": {
+      "day": {
+        "category": "technology",
+        "timespan": "day",
+        "timestamp": "2025-12-04T01:15:57.355014",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "300M"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "280M"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "200M"
+          },
+          {
+            "model": "meta-llama/llama-3.1-70b",
+            "tokens": "150M"
+          }
+        ],
+        "success": true
+      },
+      "week": {
+        "category": "technology",
+        "timespan": "week",
+        "timestamp": "2025-12-04T01:15:57.355021",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "2B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "1.8B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "1.4B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-70b",
+            "tokens": "1B"
+          }
+        ],
+        "success": true
+      },
+      "month": {
+        "category": "technology",
+        "timespan": "month",
+        "timestamp": "2025-12-04T01:15:57.355025",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "8B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "7B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "5.5B"
+          },
+          {
+            "model": "meta-llama/llama-3.1-70b",
+            "tokens": "4B"
+          }
+        ],
+        "success": true
+      }
+    },
+    "science": {
+      "week": {
+        "category": "science",
+        "timespan": "week",
+        "timestamp": "2025-12-04T01:15:57.355028",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "1.5B"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "1.2B"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "900M"
+          }
+        ],
+        "success": true
+      }
+    },
+    "translation": {
+      "week": {
+        "category": "translation",
+        "timespan": "week",
+        "timestamp": "2025-12-04T01:15:57.355035",
+        "models": [
+          {
+            "model": "anthropic/claude-3.5-sonnet",
+            "tokens": "500M"
+          },
+          {
+            "model": "openai/gpt-4o",
+            "tokens": "450M"
+          },
+          {
+            "model": "google/gemini-pro-1.5",
+            "tokens": "400M"
+          }
+        ],
+        "success": true
+      }
+    }
+  }
+}
