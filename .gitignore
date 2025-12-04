@@ -33,10 +33,6 @@ env/
 *.swo
 *~
 
-# Generated data and figures (can be regenerated)
-data/
-figures/
-
 # OS files
 .DS_Store
 Thumbs.db
